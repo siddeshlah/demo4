@@ -12,4 +12,4 @@ jobs:
       - name: checkout repo
         uses: actions/checkout@v7
       - name: sample linux command
-        run: echo"hello this is sample workflow"
+        run: echo "hello this is sample workflow"
