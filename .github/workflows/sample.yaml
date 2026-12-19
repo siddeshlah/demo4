@@ -1,0 +1,15 @@
+name: sample-workflow
+
+on:
+  push:
+    branches:
+      - 'main'
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repo
+        uses: action/checkout@v7
+      - name: sample linux command
+        run: echo"hello this is sample workflow"
