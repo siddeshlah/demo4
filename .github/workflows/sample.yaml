@@ -10,6 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout repo
-        uses: action/checkout@v7
+        uses: actions/checkout@v7
       - name: sample linux command
         run: echo"hello this is sample workflow"
