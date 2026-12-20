@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: sample linux command
-        uses: echo "this is from linux machine"
+        run:  echo "this is from linux machine"
 
         
     
