@@ -7,7 +7,7 @@ on:
       - feature*
       - hotfix*
     paths: 
-      - '.github/workflows/test.yaml'
+      - '.github/workflows/*'
 
 jobs:
   sample:
