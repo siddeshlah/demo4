@@ -6,7 +6,6 @@ on:
       - main
       - feature*
       - hotfix*
-      - bugfix*
     paths: 
       - 'demo4/.github/workflows/*'
 
